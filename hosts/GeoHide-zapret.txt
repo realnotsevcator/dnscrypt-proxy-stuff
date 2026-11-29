@@ -98,10 +98,10 @@
 217.60.179.6 login-wall.deepl.com
 217.60.179.6 login.tidal.com
 217.60.179.6 login5.spotify.com
-48.102.233.174 notebook.google.com
-48.102.233.174 notebooklm.google.com
+143.20.64.192 notebook.google.com
+143.20.64.192 notebooklm.google.com
 130.255.77.28 ntc.party
-48.102.233.174 o.pki.goog
+143.20.64.192 o.pki.goog
 217.60.179.6 oneshot-free.www.deepl.com
 217.60.179.6 open.spotify.com
 217.60.179.6 operator.chatgpt.com
@@ -111,11 +111,11 @@
 217.60.179.6 platform.claude.com
 217.60.179.6 platform.openai.com
 217.60.179.6 plugins.jetbrains.com
-48.102.233.174 proactivebackend-pa.googleapis.com
+143.20.64.192 proactivebackend-pa.googleapis.com
 217.60.179.6 public.linear.app
 217.60.179.6 resources.tidal.com
 217.60.179.6 rewards.bing.com
-48.102.233.174 robinfrontend-pa.googleapis.com
+143.20.64.192 robinfrontend-pa.googleapis.com
 217.60.179.6 s.linear.app
 217.60.179.6 sdmntpritalynorth.oaiusercontent.com
 217.60.179.6 sdmntprnortheu.oaiusercontent.com
