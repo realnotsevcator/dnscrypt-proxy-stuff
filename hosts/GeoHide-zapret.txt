@@ -125,7 +125,7 @@
 217.60.179.6 shield.deepl.com
 217.60.179.6 sora.chatgpt.com
 217.60.179.6 spclient.wg.spotify.com
-143.20.64.192 static-assets-1.truthsocial.com
+104.16.24.14 static-assets-1.truthsocial.com
 217.60.179.6 static.canva.com
 217.60.179.6 static.linear.app
 143.20.64.192 stitch.withgoogle.com
