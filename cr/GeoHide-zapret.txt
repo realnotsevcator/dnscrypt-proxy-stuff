@@ -48,7 +48,6 @@ chatgpt.com 143.20.64.192
 =gemini.google.com 143.20.64.192
 =geminiweb-pa.clients6.google.com 143.20.64.192
 =jules.google.com 143.20.64.192
-=notebook.google.com 143.20.64.192
 =notebooklm.google.com 143.20.64.192
 =webchannel-alkalimakersuite-pa.clients6.google.com 143.20.64.192
 =aitestkitchen.withgoogle.com 143.20.64.192
@@ -109,8 +108,9 @@ linear.app 143.20.64.192
 =images.tidal.com 151.101.130.142
 =labs.google 143.20.64.192
 =link.tidal.com 143.204.180.248
-=login.tidal.com 143.204.180.248
 =listen.tidal.com 18.155.0.102
+=login.tidal.com 3.165.193.246
+=notebook.google.com 31.25.239.132
 =ntc.party 130.255.77.28
 =o.pki.goog 143.20.64.192
 =patreon.com 104.16.24.14
@@ -123,7 +123,7 @@ linear.app 143.20.64.192
 =weather.com 143.20.64.192
 =web.archive.org 143.20.64.192
 =www.dyson.fr 162.159.142.173
-=www.tiktok.com 2.16.168.102
+=www.tiktok.com 23.207.210.68
 =z-p42-chat-e2ee-ig.facebook.com 57.144.248.34
 telegram.org 149.154.167.220
 =cdn.discordapp.com 162.159.128.233

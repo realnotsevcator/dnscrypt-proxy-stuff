@@ -96,9 +96,9 @@
 143.204.180.248 link.tidal.com
 18.155.0.102 listen.tidal.com
 143.20.64.192 login-wall.deepl.com
-143.204.180.248 login.tidal.com
+3.165.193.246 login.tidal.com
 143.20.64.192 login5.spotify.com
-143.20.64.192 notebook.google.com
+31.25.239.132 notebook.google.com
 143.20.64.192 notebooklm.google.com
 130.255.77.28 ntc.party
 143.20.64.192 o.pki.goog
@@ -153,7 +153,7 @@
 143.20.64.192 www.notion.so
 104.16.24.14 www.patreon.com
 143.20.64.192 www.spotify.com
-2.16.168.102 www.tiktok.com
+23.207.210.68 www.tiktok.com
 143.20.64.192 www2.deepl.com
 57.144.248.34 z-p42-chat-e2ee-ig.facebook.com
 143.20.64.192 soundcloud.com
