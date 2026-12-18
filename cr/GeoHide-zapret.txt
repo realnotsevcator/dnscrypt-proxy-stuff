@@ -71,11 +71,11 @@ deepl.com 143.20.64.192
 elevenlabs.io 143.20.64.192
 =api.fitbit.com 143.20.64.192
 =api.jetbrains.ai 143.20.64.192
-=api.tidal.com 143.204.55.116
+=api.tidal.com 65.9.130.121
 =app.notion.com 143.20.64.192
 =assets.grok.com 143.20.64.192
 =grok.com 143.20.64.192
-=auth.tidal.com 3.165.190.19
+=auth.tidal.com 3.160.150.10
 instagram.com 57.144.248.34
 =builds.parsec.app 143.20.64.192
 =calendar.notion.so 143.20.64.192
@@ -108,9 +108,9 @@ linear.app 143.20.64.192
 =geolocation.onetrust.com 143.20.64.192
 =images.tidal.com 151.101.130.142
 =labs.google 143.20.64.192
-=link.tidal.com 143.204.49.249
-=listen.tidal.com 99.84.91.102
+=link.tidal.com 18.64.15.243
 =login.tidal.com 18.64.15.243
+=listen.tidal.com 18.155.0.102
 =ntc.party 130.255.77.28
 =o.pki.goog 143.20.64.192
 =patreon.com 104.16.24.14
@@ -121,9 +121,9 @@ linear.app 143.20.64.192
 =truthsocial.com 143.20.64.192
 =upsx.weather.com 143.20.64.192
 =weather.com 143.20.64.192
-=web.archive.org 143.20.64.192
+=web.archive.org 31.25.239.132
 =www.dyson.fr 162.159.142.173
-=www.tiktok.com 2.21.20.132
+=www.tiktok.com 92.122.101.16
 =z-p42-chat-e2ee-ig.facebook.com 57.144.248.34
 telegram.org 149.154.167.220
 =cdn.discordapp.com 162.159.128.233
