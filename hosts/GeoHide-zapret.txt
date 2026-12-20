@@ -45,7 +45,7 @@
 37.221.93.128 cdn.platform.openai.com
 37.221.93.128 chatgpt.com
 37.221.93.128 checkout.www.deepl.com
-143.204.181.100 clashofclans.inbox.supercell.com
+3.173.161.2 clashofclans.inbox.supercell.com
 37.221.93.128 claude.ai
 37.221.93.128 clearance.deepl.com
 37.221.93.128 client-api.linear.app
@@ -73,7 +73,7 @@
 37.221.93.128 fitbitvestibuleshim-pa.googleapis.com
 37.221.93.128 flow.google.com
 52.222.154.50 game-assets.brawlstarsgame.com
-18.66.122.12 game-assets.clashofclans.com
+99.86.109.112 game-assets.clashofclans.com
 13.32.121.108 game-assets.clashroyaleapp.com
 37.221.93.128 gemini.google.com
 37.221.93.128 geminiweb-pa.clients6.google.com
@@ -96,7 +96,7 @@
 18.64.15.243 link.tidal.com
 18.155.0.102 listen.tidal.com
 37.221.93.128 login-wall.deepl.com
-143.204.189.250 login.tidal.com
+18.64.15.243 login.tidal.com
 37.221.93.128 login5.spotify.com
 37.221.93.128 notebook.google.com
 37.221.93.128 notebooklm.google.com
@@ -113,7 +113,7 @@
 37.221.93.128 plugins.jetbrains.com
 37.221.93.128 proactivebackend-pa.googleapis.com
 37.221.93.128 public.linear.app
-13.32.119.251 resources.tidal.com
+18.239.39.247 resources.tidal.com
 37.221.93.128 rewards.bing.com
 37.221.93.128 robinfrontend-pa.googleapis.com
 37.221.93.128 s.linear.app
@@ -129,7 +129,7 @@
 37.221.93.128 static.canva.com
 37.221.93.128 static.linear.app
 37.221.93.128 stitch.withgoogle.com
-54.192.35.123 store.supercell.com
+18.239.69.121 store.supercell.com
 37.221.93.128 sydney.bing.com
 37.221.93.128 tcr9i.chat.openai.com
 37.221.93.128 truthsocial.com
@@ -153,7 +153,7 @@
 37.221.93.128 www.notion.so
 104.16.24.14 www.patreon.com
 37.221.93.128 www.spotify.com
-23.194.190.196 www.tiktok.com
+2.16.106.10 www.tiktok.com
 37.221.93.128 www2.deepl.com
 57.144.248.34 z-p42-chat-e2ee-ig.facebook.com
 37.221.93.128 soundcloud.com
