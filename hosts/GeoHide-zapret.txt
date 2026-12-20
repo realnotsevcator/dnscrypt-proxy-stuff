@@ -10,7 +10,7 @@
 37.221.93.128 account.jetbrains.com
 37.221.93.128 accounts.scdn.co
 37.221.93.128 accounts.spotify.com
-108.138.26.36 accounts.supercell.com
+54.230.114.111 accounts.supercell.com
 37.221.93.128 accounts.x.ai
 37.221.93.128 aisandbox-pa.googleapis.com
 37.221.93.128 aistudio.google.com
@@ -27,7 +27,7 @@
 37.221.93.128 api.openai.com
 37.221.93.128 api.spotify.com
 37.221.93.128 api.squareup.com
-65.9.130.121 api.tidal.com
+18.66.171.103 api.tidal.com
 37.221.93.128 api.us.elevenlabs.io
 37.221.93.128 app.notion.com
 37.221.93.128 assets.grok.com
@@ -40,12 +40,12 @@
 37.221.93.128 backend.deepl.com
 37.221.93.128 builds.parsec.app
 37.221.93.128 calendar.notion.so
-18.64.211.38 cdn.id.supercell.com
+3.165.232.101 cdn.id.supercell.com
 37.221.93.128 cdn.oaistatic.com
 37.221.93.128 cdn.platform.openai.com
 37.221.93.128 chatgpt.com
 37.221.93.128 checkout.www.deepl.com
-18.173.187.11 clashofclans.inbox.supercell.com
+143.204.181.100 clashofclans.inbox.supercell.com
 37.221.93.128 claude.ai
 37.221.93.128 clearance.deepl.com
 37.221.93.128 client-api.linear.app
@@ -72,9 +72,9 @@
 37.221.93.128 fitbit.google.com
 37.221.93.128 fitbitvestibuleshim-pa.googleapis.com
 37.221.93.128 flow.google.com
-18.245.31.22 game-assets.brawlstarsgame.com
-18.66.122.12 game-assets.clashofclans.com
-108.138.36.24 game-assets.clashroyaleapp.com
+18.239.69.109 game-assets.brawlstarsgame.com
+18.65.194.26 game-assets.clashofclans.com
+13.32.121.108 game-assets.clashroyaleapp.com
 37.221.93.128 gemini.google.com
 37.221.93.128 geminiweb-pa.clients6.google.com
 37.221.93.128 generativelanguage.googleapis.com
@@ -93,10 +93,10 @@
 37.221.93.128 jules.google.com
 37.221.93.128 labs.google
 37.221.93.128 linear.app
-18.64.15.243 link.tidal.com
-18.155.0.102 listen.tidal.com
+3.162.147.247 link.tidal.com
+13.227.231.105 listen.tidal.com
 37.221.93.128 login-wall.deepl.com
-18.64.15.243 login.tidal.com
+143.204.189.250 login.tidal.com
 37.221.93.128 login5.spotify.com
 37.221.93.128 notebook.google.com
 37.221.93.128 notebooklm.google.com
@@ -121,7 +121,7 @@
 37.221.93.128 sdmntprnortheu.oaiusercontent.com
 37.221.93.128 sdmntprpolandcentral.oaiusercontent.com
 37.221.93.128 sdmntprukwest.oaiusercontent.com
-18.245.199.109 security.id.supercell.com
+18.172.112.37 security.id.supercell.com
 37.221.93.128 shield.deepl.com
 37.221.93.128 sora.chatgpt.com
 37.221.93.128 spclient.wg.spotify.com
@@ -139,7 +139,7 @@
 37.221.93.128 voice-proxy.www.deepl.com
 37.221.93.128 w.deepl.com
 37.221.93.128 weather.com
-37.221.93.128 web.archive.org
+37.221.93.141 web.archive.org
 37.221.93.128 webchannel-alkalimakersuite-pa.clients6.google.com
 37.221.93.128 webrtc.chatgpt.com
 37.221.93.128 write-free.www.deepl.com
